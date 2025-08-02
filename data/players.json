@@ -1,0 +1,24 @@
+
+[
+  {
+    "name": "Virat Kohli",
+    "role": "Batsman",
+    "image": "assests/images/virat kohli.avif"
+  },
+  {
+    "name": "Rajat Patidar",
+    "role": "Batsman",
+    "image": "assests/images/rajat patidar.avif"
+  },
+  {
+    "name": "Tim Seifert",
+    "role": "All-rounder",
+    "image": "assests/images/tim seifert.avif"
+  },
+  {
+    "name": "Swastik Chhikara",
+    "role": "All-rounder",
+    "image": "assests/images/swastik chhikara.avif"
+  }
+]
+
